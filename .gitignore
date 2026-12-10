@@ -1,0 +1,22 @@
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+local.properties
+.DS_Store
+# ADB keys and Python env made by the tools on first run
+tools/venv/
+tools/adbkey*
+tools/__pycache__/
+# Signing keys never go in the repo
+*.jks
+*.keystore
+# Pictures you sync to your own TV
+addons/photo-clock/pictures/*
+!addons/photo-clock/pictures/.gitkeep
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate

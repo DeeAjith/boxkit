@@ -1,0 +1,26 @@
+name: build
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [remote, launcher, addons/photo-clock]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: android-actions/setup-android@v3
+      - name: Build
+        working-directory: ${{ matrix.project }}
+        run: chmod +x gradlew && ./gradlew --no-daemon assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk-${{ strategy.job-index }}
+          path: ${{ matrix.project }}/app/build/outputs/apk/release/*.apk

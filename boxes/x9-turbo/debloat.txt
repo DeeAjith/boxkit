@@ -1,0 +1,31 @@
+# X9 Turbo (Allwinner athena-p7, Android 12) - chosen 2026-12-10
+# Factory test / debug
+com.DeviceTest
+com.softwinner.agingdragonbox
+com.softwinner.dragonbox
+com.softwinner.dragonatt
+com.softwinner.awlogsettings
+com.android.traceur
+com.android.egg
+# Phone / print leftovers
+com.android.bips
+com.android.printspooler
+com.android.printservice.recommendation
+com.android.mms.service
+com.android.smspush
+com.android.simappdialog
+com.android.hotspot2.osulogin
+com.android.bookmarkprovider
+com.android.music
+com.android.gallery3d
+com.android.wallpaper.livepicker
+# Vendor updaters / store / cleaner
+com.ald.update
+com.elebao.update
+com.ald.appstore
+com.oranth.memoryclean
+# Google recommendations / feedback
+com.google.android.tvrecommendations
+com.google.android.feedback
+# Leftover first-boot setup that still claims Home (setup already complete)
+com.softwinner.provision

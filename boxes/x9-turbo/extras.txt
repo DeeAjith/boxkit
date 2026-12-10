@@ -1,0 +1,7 @@
+# Optional extras (EXTRAS=1). Each one turns off something some people use:
+# Stock YouTube - only if you watch YouTube in SmartTube instead
+com.google.android.youtube.tv
+# Miracast receiver - breaks the remote's "Mirror phone" button
+com.softwinner.miracastReceiver
+# Google voice search - breaks the remote's microphone button
+com.google.android.katniss

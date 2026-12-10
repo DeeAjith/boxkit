@@ -1,0 +1,34 @@
+# Generates BoxKitRemote.xcodeproj: brew install xcodegen && xcodegen (run in ios/)
+name: BoxKitRemote
+options:
+  bundleIdPrefix: org.boxkit
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""   # pick your own team in Xcode; never commit it
+targets:
+  BoxKitRemote:
+    type: application
+    platform: iOS
+    sources: [BoxKitRemote]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.boxkit.remote   # free Apple IDs need a unique one: change it to yours
+        PRODUCT_NAME: BoxKitRemote
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: BoxKitRemote/Info.plist
+      properties:
+        CFBundleDisplayName: BoxKit Remote
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Dark
+        NSLocalNetworkUsageDescription: BoxKit Remote finds your TV box on the Wi-Fi and sends it button presses.
+        NSBonjourServices: [_x9remote._tcp]
