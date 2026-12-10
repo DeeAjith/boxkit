@@ -38,7 +38,7 @@ public class PairActivity extends Activity {
         codeView.setTypeface(Typeface.DEFAULT_BOLD);
         codeView.setPadding(0, (int) (24 * dp), 0, (int) (24 * dp));
         TextView hint = new TextView(this);
-        hint.setText("Enter this code in the X9 Remote app on your phone");
+        hint.setText("Enter this code in the BoxKit Remote app on your phone");
         hint.setTextColor(0xFF8C8C99);
         hint.setTextSize(20);
         for (TextView t : new TextView[] {title, codeView, hint}) t.setGravity(Gravity.CENTER);
